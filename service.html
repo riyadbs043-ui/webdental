@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Clinique Dentaire - Services</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#13c8ec",
+              "background-light": "#f6f8f8",
+              "background-dark": "#101f22",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+<style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-800 dark:text-slate-200">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<header class="sticky top-0 z-10 w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-b border-slate-200 dark:border-slate-800">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex h-16 items-center justify-between">
+<div class="flex items-center gap-4">
+<h1 class="text-xl font-bold text-slate-900 dark:text-white">Clinique Dentaire</h1>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="index.html">Accueil</a>
+<a class="text-sm font-medium text-primary dark:text-primary" href="service.php">Services</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="contact.php">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+  <a href="rendezvous.php">
+    <button class="bg-primary text-white font-bold text-sm px-4 py-2 rounded-lg hover:bg-primary/90 transition-colors">
+      Prendre rendez-vous
+    </button>
+  </a>
+</div>
+</div>
+</div>
+</header>
+
+<main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+<div class="max-w-4xl mx-auto">
+<div class="text-center mb-12">
+<h2 class="text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight sm:text-5xl">Services</h2>
+<p class="mt-4 text-lg text-slate-600 dark:text-slate-400">
+Découvrez notre gamme complète de services dentaires conçus pour répondre à vos besoins en matière de santé bucco-dentaire. 
+Des examens de routine aux traitements les plus avancés, notre équipe expérimentée est là pour vous offrir des soins exceptionnels.
+</p>
+</div>
+
+<div class="space-y-16">
+
+<div class="space-y-8">
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white border-l-4 border-primary pl-4">
+Dentisterie préventive
+</h3>
+
+<div class="divide-y divide-slate-200 dark:divide-slate-800">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 py-6">
+<p class="font-medium text-slate-600 dark:text-slate-300">Examens de routine</p>
+<p class="col-span-2 text-slate-700 dark:text-slate-400">
+Examens dentaires réguliers pour surveiller votre santé bucco-dentaire et détecter les problèmes à un stade précoce.
+</p>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 py-6">
+<p class="font-medium text-slate-600 dark:text-slate-300">Nettoyage professionnel</p>
+<p class="col-span-2 text-slate-700 dark:text-slate-400">
+Nettoyage approfondi pour éliminer la plaque et le tartre, favoriser des gencives saines et prévenir les caries.
+</p>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 py-6">
+<p class="font-medium text-slate-600 dark:text-slate-300">Traitement au fluor</p>
+<p class="col-span-2 text-slate-700 dark:text-slate-400">
+Application de fluor pour renforcer l’émail des dents et les protéger contre les caries.
+</p>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 py-6">
+<p class="font-medium text-slate-600 dark:text-slate-300">Scellants dentaires</p>
+<p class="col-span-2 text-slate-700 dark:text-slate-400">
+Revêtements protecteurs appliqués sur les molaires afin de prévenir les caries.
+</p>
+</div>
+</div>
+</div>
+
+<div class="space-y-8">
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white border-l-4 border-primary pl-4">
+Dentisterie restauratrice
+</h3>
+
+<div class="divide-y divide-slate-200 dark:divide-slate-800">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 py-6">
+<p class="font-medium text-slate-600 dark:text-slate-300">Plombages</p>
+<p class="col-span-2 text-slate-700 dark:text-slate-400">
+Traitement des caries à l’aide de résine composite ou d’amalgame pour restaurer la dent.
+</p>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 py-6">
+<p class="font-medium text-slate-600 dark:text-slate-300">Traitement de canal</p>
+<p class="col-span-2 text-slate-700 dark:text-slate-400">
+Traitement de la pulpe infectée afin de soulager la douleur et préserver la dent.
+</p>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 py-6">
+<p class="font-medium text-slate-600 dark:text-slate-300">Couronnes dentaires</p>
+<p class="col-span-2 text-slate-700 dark:text-slate-400">
+Couronnes sur mesure qui recouvrent les dents endommagées pour restaurer leur forme et leur solidité.
+</p>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 py-6">
+<p class="font-medium text-slate-600 dark:text-slate-300">Ponts dentaires</p>
+<p class="col-span-2 text-slate-700 dark:text-slate-400">
+Dispositifs prothétiques servant à remplacer une ou plusieurs dents manquantes.
+</p>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 py-6">
+<p class="font-medium text-slate-600 dark:text-slate-300">Prothèses dentaires</p>
+<p class="col-span-2 text-slate-700 dark:text-slate-400">
+Appareils amovibles destinés à remplacer les dents manquantes et les tissus environnants.
+</p>
+</div>
+</div>
+</div>
+
+<div class="space-y-8">
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white border-l-4 border-primary pl-4">
+Dentisterie esthétique
+</h3>
+
+<div class="divide-y divide-slate-200 dark:divide-slate-800">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 py-6">
+<p class="font-medium text-slate-600 dark:text-slate-300">Blanchiment des dents</p>
+<p class="col-span-2 text-slate-700 dark:text-slate-400">
+Procédures visant à éclaircir la couleur des dents et éliminer les taches.
+</p>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 py-6">
+<p class="font-medium text-slate-600 dark:text-slate-300">Facettes dentaires</p>
+<p class="col-span-2 text-slate-700 dark:text-slate-400">
+Fines coquilles personnalisées placées sur la face visible des dents pour améliorer leur apparence.
+</p>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 py-6">
+<p class="font-medium text-slate-600 dark:text-slate-300">Invisalign</p>
+<p class="col-span-2 text-slate-700 dark:text-slate-400">
+Gouttières transparentes permettant d’aligner les dents discrètement.
+</p>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 py-6">
+<p class="font-medium text-slate-600 dark:text-slate-300">Collage esthétique</p>
+<p class="col-span-2 text-slate-700 dark:text-slate-400">
+Application de résine pour réparer fissures, éclats ou espaces entre les dents.
+</p>
+</div>
+</div>
+</div>
+
+<div class="space-y-8">
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white border-l-4 border-primary pl-4">
+Services spécialisés
+</h3>
+
+<div class="divide-y divide-slate-200 dark:divide-slate-800">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 py-6">
+<p class="font-medium text-slate-600 dark:text-slate-300">Implants dentaires</p>
+<p class="col-span-2 text-slate-700 dark:text-slate-400">
+Racines artificielles insérées dans l’os pour soutenir des dents de remplacement.
+</p>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 py-6">
+<p class="font-medium text-slate-600 dark:text-slate-300">Orthodontie</p>
+<p class="col-span-2 text-slate-700 dark:text-slate-400">
+Traitement des dents et mâchoires mal alignées pour améliorer la fonction et l’esthétique.
+</p>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 py-6">
+<p class="font-medium text-slate-600 dark:text-slate-300">Parodontologie</p>
+<p class="col-span-2 text-slate-700 dark:text-slate-400">
+Traitement des maladies des gencives pour restaurer leur santé.
+</p>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 py-6">
+<p class="font-medium text-slate-600 dark:text-slate-300">Chirurgie buccale</p>
+<p class="col-span-2 text-slate-700 dark:text-slate-400">
+Interventions chirurgicales sur les dents, les gencives et la mâchoire.
+</p>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</main>
+</div>
+</body>
+</html>
